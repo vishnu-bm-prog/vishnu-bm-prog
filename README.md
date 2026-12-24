@@ -6,6 +6,8 @@
 
 **BCA Full Stack AI Development Student · Jain University, Kochi**
 
+<img src="./typing.svg" alt="Full Stack AI Development Student, Frontend and Backend Developer" width="100%" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=ff003c)](https://github.com/vishnu-bm-prog)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://www.linkedin.com/in/vishnu-bm-248380343/)
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=ff003c)](https://www.instagram.com/carex.43/)
@@ -30,12 +32,13 @@ I am currently pursuing a Bachelor of Computer Applications (BCA) in Full Stack 
 
 ## My Repositories
 
-| Project | Description | Tech |
-|---|---|---|
-| [Velvet Crave](https://github.com/vishnu-bm-prog/Velvet-Crave-) | Velvet Crave project | — |
-| [Aaranu Imposter](https://github.com/vishnu-bm-prog/aaranu-imposter) | Aaranu Imposter project | — |
-| [Portfolio](https://github.com/vishnu-bm-prog/Portfolio) | My personal portfolio | JavaScript |
-| [RAG PDF Chatbot](https://github.com/vishnu-bm-prog/RAG-PDF-Chatbot) | Answers questions from an uploaded PDF using a local AI model | Python, Starlette, ChromaDB, Ollama, HTML, CSS, JS |
+<a href="https://github.com/vishnu-bm-prog/Velvet-Crave-"><img src="./velvet.svg" alt="Velvet Crave: Velvet Crave project" width="100%" /></a>
+
+<a href="https://github.com/vishnu-bm-prog/aaranu-imposter"><img src="./imposter.svg" alt="Aaranu Imposter: Aaranu Imposter project" width="100%" /></a>
+
+<a href="https://github.com/vishnu-bm-prog/Portfolio"><img src="./portfolio.svg" alt="Portfolio: My personal portfolio · JavaScript" width="100%" /></a>
+
+<a href="https://github.com/vishnu-bm-prog/RAG-PDF-Chatbot"><img src="./rag.svg" alt="RAG PDF Chatbot: Answers questions from a PDF with local AI · Python" width="100%" /></a>
 
 [View all repositories](https://github.com/vishnu-bm-prog?tab=repositories)
 
