@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Vishnu BM - Full Stack AI Development" width="100%" />
+<img src="./banner.svg" alt="Vishnu BM - Full Stack AI Development" width="100%" />
 
 # Hi, I’m Vishnu BM
 
